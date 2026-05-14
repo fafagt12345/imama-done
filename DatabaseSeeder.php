@@ -22,11 +22,6 @@ class DatabaseSeeder extends Seeder
             'email_verified_at' => now(),
         ]);
 
-        $this->call([
-            CategorySeeder::class,
-            DivisionSeeder::class,
-            // Tambahkan seeder lain di sini
-            // PostSeeder::class, // Contoh: jika ingin data dummy post
-        ]);
+        // Anda bisa menambahkan seeder lainnya di sini
     }
 }
